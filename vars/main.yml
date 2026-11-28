@@ -2,7 +2,7 @@
 # overrides for devsec.hardening.os_hardening, see:
 # https://github.com/dev-sec/ansible-collection-hardening/blob/master/roles/os_hardening/defaults/main.yml
 os_auditd_enabled: false
-os_auth_pw_max_age: 99999
+os_auth_pw_max_age: -1
 ufw_manage_defaults: false
 
 # lynis kernel hardening, see: https://cisofy.com/lynis/controls/KRNL-6000/
